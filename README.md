@@ -23,22 +23,6 @@ Este projeto consiste em uma aplicação Fullstack (Backend API + Frontend Simpl
 * **JWT & Bcrypt:** Segurança e Autenticação.
 * **HTML5/CSS3/JS:** Interface do usuário.
 
-## 📂 Estrutura do Projeto
-
-O projeto segue o padrão MVC (Model-View-Controller) para organização de código:
-
-```text
-├── public/           # Arquivos do Frontend (HTML, CSS, JS)
-├── src/
-│   ├── config/       # Configuração de conexão com o Banco
-│   ├── controllers/  # Lógica das requisições (Regras de negócio)
-│   ├── middleware/   # Verificação de token de acesso
-│   ├── models/       # Schemas do Banco de Dados
-│   └── routes/       # Definição das rotas da API
-├── .env.example      # Exemplo das variáveis de ambiente necessárias
-└── server.js         # Ponto de entrada da aplicação
-```
-
 ## 🔧 Como rodar o projeto
 
 ### Pré-requisitos
