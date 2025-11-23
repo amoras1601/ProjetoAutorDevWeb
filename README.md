@@ -33,8 +33,8 @@ Este projeto consiste em uma aplicação Fullstack (Backend API + Frontend Simpl
 
 **1. Clone o repositório**
 ```bash
-git clone https://github.com/SEU-USUARIO/NOME-DO-REPO.git
-cd NOME-DO-REPO
+git clone https://github.com/amoras1601/ProjetoAutorDevWeb.git
+cd ProjetoAutorDevWeb
 ```
 
 **2. Instale as dependências**
